@@ -9,6 +9,8 @@ from nltk.corpus import stopwords
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.preprocessing import StandardScaler
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 CORS(app)  # Enable CORS for all routes
 
